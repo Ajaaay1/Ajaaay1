@@ -1,6 +1,5 @@
 <div align="center">
 
-![snake gif](https://raw.githubusercontent.com/Ajaaay1/Ajaaay1/output/github-snake-dark.svg)
 
 ## 🌐 Socials:
 
@@ -16,13 +15,11 @@
 ![](https://streak-stats.demolab.com/?user=Ajaaay1&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ajaaay1&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=Ajaaay1&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
----
 
 [![](https://komarev.com/ghpvc/?username=Ajaaay1&icon=0&color=0)](https://visitcount.itsvg.in)
+
+![snake gif](https://github.com/Ajaaay1/Ajaaay1/blob/output/github-snake-dark.svg)
+
 
 </div>
 
@@ -30,4 +27,3 @@
 
 
 
-![snake gif](https://github.com/Ajaaay1/Ajaaay1/blob/output/github-snake-dark.svg)
